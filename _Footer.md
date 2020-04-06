@@ -1,0 +1,1 @@
+Interested in my work? You can view all my available Bukkit/Spigot plugins on [Spigot](https://www.spigotmc.org/resources/authors/xzot1k.45651/), [Mc-Market](https://www.mc-market.org/resources/11595/), and [Songoda](https://songoda.com/profile/xzot1k).
