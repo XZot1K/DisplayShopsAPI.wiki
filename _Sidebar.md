@@ -1,19 +1,19 @@
 **Wiki**
 
-* [Home](https://github.com/XZot1K/DisplayShops/wiki)
+* [Home](https://github.com/XZot1K/DisplayShopsAPI/wiki)
 
 **General Help**
 
-* [Commands](https://github.com/XZot1K/DisplayShops/wiki/commands)
-* [Permissions](https://github.com/XZot1K/DisplayShops/wiki/permissions)
-* [Shop Creation](https://github.com/XZot1K/DisplayShops/wiki/shop-creation)
-* [Configuration](https://github.com/XZot1K/DisplayShops/wiki/configuration)
-* [Plugin Logistics](https://github.com/XZot1K/DisplayShops/wiki/plugin-logistics)
+* [Commands](https://github.com/XZot1K/DisplayShopsAPI/wiki/commands)
+* [Permissions](https://github.com/XZot1K/DisplayShopsAPI/wiki/permissions)
+* [Shop Creation](https://github.com/XZot1K/DisplayShopsAPI/wiki/shop-creation)
+* [Configuration](https://github.com/XZot1K/DisplayShopsAPI/wiki/configuration)
+* [Plugin Logistics](https://github.com/XZot1K/DisplayShopsAPI/wiki/plugin-logistics)
 
 **Advanced Help**
-* [Developer API](https://github.com/XZot1K/DisplayShops/wiki/developer-api)
+* [Developer API](https://github.com/XZot1K/DisplayShopsAPI/wiki/developer-api)
 
 **I Need Help!**
 
-* [FAQ](https://github.com/XZot1K/DisplayShops/wiki/faq)
+* [FAQ](https://github.com/XZot1K/DisplayShopsAPI/wiki/faq)
 * [Contact](https://discord.gg/pzAsqsZ)
