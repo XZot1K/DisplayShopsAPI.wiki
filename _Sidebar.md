@@ -6,7 +6,7 @@
 
 * [Commands](https://github.com/XZot1K/DisplayShopsAPI/wiki/commands)
 * [Permissions](https://github.com/XZot1K/DisplayShopsAPI/wiki/permissions)
-* [Shop Creation](https://github.com/XZot1K/DisplayShopsAPI/wiki/shop-creation)
+* [How Does It Work?](https://github.com/XZot1K/DisplayShopsAPI/wiki/shop-guide)
 * [Configuration](https://github.com/XZot1K/DisplayShopsAPI/wiki/configuration)
 * [Plugin Logistics](https://github.com/XZot1K/DisplayShopsAPI/wiki/plugin-logistics)
 
