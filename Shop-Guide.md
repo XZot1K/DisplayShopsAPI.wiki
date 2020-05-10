@@ -14,3 +14,8 @@ To complete the process, hold the item for sale in hand and **SNEAK + RIGHT-CLIC
 
 To access the edit menu of a shop, a user must be an assistant or owner of the shop. As long as access is permitted to the user, the user can simply **SNEAK + CLICK** the base-block of the shop to open the management menu. Assistants will be able to do **ANYTHING** to the shop **EXCEPT** delete it. Owners of the shop or Admins are the only valid entities that have the ability to perform the delete action.
 ***
+### Shop Customization (Per-Shop)
+Each shop can be fully customized to its owner's style, needs, and wants. The most drastic customizable features include the base-block selection and description. Below please find all available customizable features found inside the shop's edit menu:
+* **Balance Management -** `This option allows a suitable player to generally manage the shop's currency so that the shop has the ability to purchase items from the investor, similar to a vending machine's functionality. A suitable player must also withdraw currency from the balance every so often to keep the balance in check and prevent it from reaching the maximum value.`
+* **Base-Block Selection -*** `This option opens a secondary interface to allow a suitable player to adjust the visual base block of the shop, personalizing it and adding a bit of spice to its visual style!`
+* **Stock Management -** `This option works similarly to the balance management option; however, instead of a balance it is the full unit stock. This controls the amount of items the shop has avaliable to be purchased.`
