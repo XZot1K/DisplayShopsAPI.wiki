@@ -2,8 +2,13 @@
 `Rather than typing '/displayshops <args>' to access/invoke commands the alias '/ds <args>' can be used for short. This also provides the user to have more character space when typing out commands and avoid the character limit given by default Minecraft.`
 ***
 
-## Admin Commands
+## User Commands
+| Command  | Description |
+| :---: | :---: |
+| /displayshops buy | Purchases one shop creation item from the server directly using the price 'creation-item-price' defined in the 'config.yml' |
+| /displayshops delete | Deletes the shop currently in-sight. This will only follow through if the player has ownership or administrator permissions over the shop. |
 
+## Admin Commands
 | Command  | Description |
 | :---: | :---: |
 | /displayshops reload | Reloads all shops and the configuration file. This command also attempts to restart all tasks and even save/reload all currently accessible shops.  |
@@ -20,8 +25,3 @@
 | /displayshops [createmarketregion/cmr] [id] | Creates a new market region using an existing region obtained from selection mode and the defined ID. The argument 'createmarketregion' or 'cmr' can be used here. |
 | /displayshops [deletemarketregion/dmr] [id] | Deletes an existing market region at the defined ID. The argument 'deletemarketregion' or 'dmr' can be used here. |
 | /displayshops [marketregionlist/mrl] | Obtains a full list of all existing market region IDs. The argument 'marketregionlist' or 'mrl' can be used here. |
-## User Commands
-| Command  | Description |
-| :---: | :---: |
-| /displayshops buy | Purchases one shop creation item from the server directly using the price 'creation-item-price' defined in the 'config.yml' |
-| /displayshops delete | Deletes the shop currently in-sight. This will only follow through if the player has ownership or administrator permissions over the shop. |
