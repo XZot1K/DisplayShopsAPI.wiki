@@ -8,16 +8,24 @@
 | displayshops.craft | Allows the player to craft the shop creation item. |
 | displayshops.visit | Allows the player to teleport to a safe location near a shop. |
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
+| displayshops.help | Allows the sender to view the user help message. |
 
 ## Admin Permissions
 | Permission  | Description |
 | :---: | :---: |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
-| displayshops.* |   |
+| displayshops.* | Gives all permissions contained in the plugin. |
+| displayshops.give | Allows the sender to give display shop creation items to players. |
+| displayshops.reload | Allows the sender to reload the shops, configurations, etc. |
+| displayshops.edit | Allows the player to do anything to any shop without being the rightful owner. |
+| displayshops.stock | Allows the player to set the stock of the shop they are looking at. |
+| displayshops.owner | Allows the player to set the owner of the shop they are looking at. |
+| displayshops.cmr | Allows the player to create a market region. |
+| displayshops.dmr | Allows the player to delete a market region. |
+| displayshops.sm | Allows the player to enter region selection mode. |
+| displayshops.mrl | Allows the player to view all market region ids. |
+| displayshops.adminhelp | The admin help message will be shown instead of the user help message. |
+| displayshops.admindelete | Allows the player to delete a shop even if they do not own it or it is an admin shop. |
+| displayshops.cdbypass | Allows the player to bypass any cooldowns the plugin uses. |
+| displayshops.info | Allows the player to see information about the current plugin build. |
+| displayshops.cleanup | Allows the player to use the shop cleanup command. |
+| displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
