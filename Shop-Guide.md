@@ -2,6 +2,8 @@
 ***
 ### General Information
 Shops are the main aspect of DisplayShops. These shops can be used to sell, purchase, obtain, give, or even take items.
+
+As a general note, when needing to disable a feature such as a sell or buy price, the value can be set to -1 to disable that particular numerical feature.
 ***
 ### Shop Actions
 The following are all actions that can be performed on a shop's base block:
