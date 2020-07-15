@@ -10,6 +10,9 @@
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
 | displayshops.help | Allows the sender to view the user help message. |
 | displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
+| displayshops.limit.{amount} | This adjusts how many shops the player can have at one time (Does NOT efect existing shops). |
+| displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
+| displayshops.stock.{amount} | This adjusts how much stock a player can have in all their shops. |
 
 ## Admin Permissions
 | Permission  | Description |
@@ -30,3 +33,5 @@
 | displayshops.info | Allows the player to see information about the current plugin build. |
 | displayshops.cleanup | Allows the player to use the shop cleanup command. |
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
+| displayshops.limit.* | Provides unlimited shops for the player. |
+| displayshops.stock.max | Allows the player to have unlimited amounts of stock in any of their shops. |
