@@ -18,6 +18,7 @@
 | Permission  | Description |
 | :---: | :---: |
 | displayshops.* | Gives all permissions contained in the plugin. |
+| displayshops.admin | Allows the player to set the shop in their line of sight to admin mode and bypass the visit command charge. |
 | displayshops.give | Allows the sender to give display shop creation items to players. |
 | displayshops.reload | Allows the sender to reload the shops, configurations, etc. |
 | displayshops.edit | Allows the player to do anything to any shop without being the rightful owner. |
