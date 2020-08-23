@@ -13,6 +13,8 @@
 | displayshops.limit.{amount} | This adjusts how many shops the player can have at one time (Does NOT efect existing shops). |
 | displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
 | displayshops.stock.{amount} | This adjusts how much stock a player can have in all their shops. |
+| displayshops.bbm.<material> | This enables the player to unlock particular materials in the base-block selection menu. |
+| displayshops.bbm.* | This enables the player to unlock all materials in the base-block selection menu. |
 
 ## Admin Permissions
 | Permission  | Description |
