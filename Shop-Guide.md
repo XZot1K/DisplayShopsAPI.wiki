@@ -44,3 +44,12 @@ Admin shops also DO NOT have a balance limitation and DO NOT collect balance fro
 Currently, market regions don't have a lot of functionality. These are used mainly to attempt and override other plugins to allow better support in protected regions.
 
 To make a region, the command **/ds sm** must be used to enter selection mode. Similar to [WorldEdit](https://dev.bukkit.org/projects/worldedit), the player must select a high and low point using the left and right click actions to create a cuboid/rectangular selection. Once completed, the player must run the **/ds cmr <region name>** command to create the region.
+***
+### Hooks
+Currently PlotSquared and PlaceholderAPI are the only two plugins automatically hooked into by DisplayShops.
+
+All PlaceholderAPI values are replaced in certain areas of the plugin, but some new existing PlaceholderAPI placeholders created by DisplayShops are:
+| Placeholder  | Description |
+| :---: | :---: |
+| %displayshops_limit% | Gets how many functioning shops a player can have at one time. (Returns -1 if the player has no limit) |
+| %displayshops_count% | Gets how many functioning shops a player currently has. |
