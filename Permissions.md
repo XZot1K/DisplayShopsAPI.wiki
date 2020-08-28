@@ -9,7 +9,6 @@
 | displayshops.visit | Allows the player to teleport to a safe location near a shop. |
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
 | displayshops.help | Allows the sender to view the user help message. |
-| displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
 | displayshops.limit.{amount} | This adjusts how many shops the player can have at one time (Does NOT efect existing shops). |
 | displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
 | displayshops.stock.{amount} | This adjusts how much stock a player can have in all their shops. |
