@@ -37,3 +37,4 @@
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 | displayshops.limit.* | Provides unlimited shops for the player. |
 | displayshops.stock.max | Allows the player to have unlimited amounts of stock in any of their shops. |
+| displayshops.bbmaccess | Allows the player to unlock/lock all base-block materials for a player using the unlock/lock commands. |
