@@ -3,6 +3,8 @@
 ### General Information
 Shops are the main aspect of DisplayShops. These shops can be used to sell, purchase, obtain, give, or even take items.
 
+Each shop works similarly to a vending machine, it has its own virtual balance which an owner or assistance can deposit alongside withdrawal from. In the main configuration (config.yml), the option "sync-owner-balance" can be enabled to automatically try and handle transactions from that particular player's vault balance. The sync option does NOT interfere with item-for-item by any means.
+
 As a general note, when needing to disable a feature such as a sell or buy price, the value can be set to -1 to disable that particular numerical feature.
 ***
 ### Shop Actions
@@ -23,6 +25,13 @@ To complete the process, hold the item for sale in hand and **SNEAK + RIGHT-CLIC
 
 To access the edit menu of a shop, a user must be an assistant or owner of the shop. As long as access is permitted to the user, the user can simply **SNEAK + CLICK** the base-block of the shop to open the management menu. Assistants will be able to do **ANYTHING** to the shop **EXCEPT** delete it. Owners of the shop or Admins are the only valid entities that have the ability to perform the delete action.
 ***
+### Item-For-Item Shops
+As mentioned in the **General Information** section above, shops are similar to a vending machine which requires the owner to manage the balance manually by either depositing when the shop is low on funds or withdraw if it's reaching its limit.
+
+Item-For-Item trading can be enabled by simply disabling vault in the "config.yml" and then adjusting the default currency item alongside making the decision as to whether that item should be forced at all times. Forcing the item means that the shop's trade item (item wanted for the shop item) can NOT be adjusted by the player and will require that default currency item at ALL times. The amount requirement can still be adjusted, of course.
+
+Nothing changes in terms of functionality aside that the owner or assistant of a shop must set the trade item alongside how much is required. Since this trade item could be anything, the preview item aka shop-item (the item being sold) can be interacted with to show the trade item until interacted with once more with the transaction interface used during the buying or selling actions.
+
 ### Shop Customization (Per-Shop)
 Each shop can be fully customized to its owner's style, needs, and wants. The most drastic customizable features include the base-block selection and description. Below please find all available customizable features found inside the shop's edit menu:
 * **Balance Management -** `This option allows a suitable player to generally manage the shop's currency so that the shop has the ability to purchase items from the investor, similar to a vending machine's functionality. A suitable player must also withdraw currency from the balance every so often to keep the balance in check and prevent it from reaching the maximum value.`
