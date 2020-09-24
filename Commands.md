@@ -27,3 +27,4 @@
 | /displayshops [marketregionlist/mrl] | Obtains a full list of all existing market region IDs. The argument 'marketregionlist' or 'mrl' can be used here. |
 | /displayshops unlock [player] | Unlocks all base-block materials for the provided player. |
 | /displayshops lock [player] | Locks all base-block materials for the provided player. |
+| /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
