@@ -16,6 +16,8 @@
 | /displayshops give [player] [amount] | Gives the entered player the defined amount of shop creation items in the form of itemstacks. |
 | /displayshops admin | Turns the shop currently in-sight into an administrator shop. If the shop is already an administrator shop, the owner command will need to be used instead to convert it back into a normal shop. |
 | /displayshops stock [amount] | Sets the stock count of the shop currently in-sight to the defined amount. If the amount is set below zero (must be an administrator shop), the shop will have no limit in terms of stock. This amount can NOT exceed the 'max-shop-stock' value found in the 'config.yml'. |
+| /displayshops visit [shop-id] | Attempts to visit the shop's location. |
+| /displayshops copy | Copies the shop's ID that is currently in sight. |
 | /displayshops owner [player] | Sets the owner of the shop currently in-sight to the defined player. This is used to transfer ownership on an administrator level. This command can be used to revert a shop to a normal state rather than an administrator. |
 | /displayshops [addcommand/addcmd] [command] | Adds a command to the shop currently in-sight which will run when a player purchases from a shop. For the first argument, 'addcommand' or 'addcmd' can be used and the command itself must NOT have a slash (/) and end with either ':PLAYER' or ':CONSOLE' to identify how/where the command is run. |
 | /displayshops [removecommand/removecmd] [index] | Removes a command from the shop currently in-sight. When commands are added to a shop, they start with index zero and increase. The defined index will be the command that is removed from the shop. |
