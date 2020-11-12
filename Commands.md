@@ -30,3 +30,4 @@
 | /displayshops unlock [player] | Unlocks all base-block materials for the provided player. |
 | /displayshops lock [player] | Locks all base-block materials for the provided player. |
 | /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
+| /displayshops cleanup | Cleans all semi-broken to broken shops found throughout the virtual memory |
