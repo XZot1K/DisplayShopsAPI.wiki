@@ -7,6 +7,8 @@
 | :---: | :---: |
 | /displayshops buy | Purchases one shop creation item from the server directly using the price 'creation-item-price' defined in the 'config.yml' |
 | /displayshops delete | Deletes the shop currently in-sight. This will only follow through if the player has ownership or administrator permissions over the shop. |
+| /displayshops <rent/renew> | Rents or renews the market region located at the player's current location. |
+| /displayshops <rent/renew> <id> | Rents or renews the market region entered. |
 
 ## Admin Commands
 | Command  | Description |
@@ -30,4 +32,6 @@
 | /displayshops unlock [player] | Unlocks all base-block materials for the provided player. |
 | /displayshops lock [player] | Locks all base-block materials for the provided player. |
 | /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
-| /displayshops cleanup | Cleans all semi-broken to broken shops found throughout the virtual memory |
+| /displayshops cleanup | Cleans all semi-broken to broken shops found throughout the virtual memory. |
+| /displayshops <reset> | Resets the market region at the player's current location (Clears shops, rent, etc.). |
+| /displayshops <reset> <id> | Resets the market region entered (Clears shops, rent, etc.). |
