@@ -9,11 +9,12 @@
 | displayshops.visit | Allows the player to teleport to a safe location near a shop. |
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
 | displayshops.help | Allows the sender to view the user help message. |
-| displayshops.limit.{amount} | This adjusts how many shops the player can have at one time (Does NOT efect existing shops). |
+| displayshops.limit.{amount} | This adjusts how many shops the player can have at one time (Does NOT effect existing shops). |
 | displayshops.pm.{modifier} | This discounts the player's promotion price by the modifier. |
 | displayshops.stock.{amount} | This adjusts how much stock a player can have in all their shops. |
 | displayshops.bbm.<material> | This enables the player to unlock particular materials in the base-block selection menu. |
 | displayshops.bbm.* | This enables the player to unlock all materials in the base-block selection menu. |
+| displayshops.rent | This enables the player to utilize the market region rent/renew command. |
 
 ## Admin Permissions
 | Permission  | Description |
@@ -39,3 +40,4 @@
 | displayshops.stock.max | Allows the player to have unlimited amounts of stock in any of their shops. |
 | displayshops.bbmaccess | Allows the player to unlock/lock all base-block materials for a player using the unlock/lock commands. |
 | displayshops.clear | Allows the sender to use the clear command to remove all shops from a defined world. |
+| displayshops.reset | This enables the sender to utilize the market region reset command. |
