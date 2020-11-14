@@ -33,5 +33,5 @@
 | /displayshops lock [player] | Locks all base-block materials for the provided player. |
 | /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
 | /displayshops cleanup | Cleans all semi-broken to broken shops found throughout the virtual memory. |
-| /displayshops [reset] | Resets the market region at the player's current location (Clears shops, rent, etc.). |
-| /displayshops [reset] [id] | Resets the market region entered (Clears shops, rent, etc.). |
+| /displayshops reset | Resets the market region at the player's current location (Clears shops, rent, etc.). |
+| /displayshops reset [id] | Resets the market region entered (Clears shops, rent, etc.). |
