@@ -8,6 +8,7 @@
 
 **Advanced Help**
 * [Developer API](https://github.com/XZot1K/DisplayShopsAPI/wiki/developer-api)
+* [Configuration Notes](https://github.com/XZot1K/DisplayShopsAPI/wiki/configuration-notes)
 
 **I Need Help!**
 * [Contact](https://discord.gg/pzAsqsZ)
