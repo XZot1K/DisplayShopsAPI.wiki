@@ -28,7 +28,7 @@ To access the edit menu of a shop, a user must be an assistant or owner of the s
 ### Item-For-Item Shops
 As mentioned in the **General Information** section above, shops are similar to a vending machine which requires the owner to manage the balance manually by either depositing when the shop is low on funds or withdraw if it's reaching its limit.
 
-Item-For-Item trading can be enabled by simply disabling vault in the "config.yml" and then adjusting the default currency item alongside making the decision as to whether that item should be forced at all times. Forcing the item means that the shop's trade item (item wanted for the shop item) can NOT be adjusted by the player and will require that default currency item at ALL times. The amount requirement can still be adjusted, of course.
+Item-For-Item trading can be enabled by simply disabling Vault in the "config.yml" and then adjusting the default currency item alongside making the decision as to whether that item should be forced at all times. Forcing the item means that the shop's trade item (item wanted for the shop item) can NOT be adjusted by the player and will require that default currency item at ALL times. The amount requirement can still be adjusted, of course.
 
 Nothing changes in terms of functionality aside that the owner or assistant of a shop must set the trade item alongside how much is required. Since this trade item could be anything, the preview item aka shop-item (the item being sold) can be interacted with to show the trade item until interacted with once more with the transaction interface used during the buying or selling actions.
 
@@ -47,15 +47,17 @@ Admin shops are a shop that has no owner, in short. To make an admin shop, a pla
 
 By default, admin shops DO NOT have unlimited stock. In order to make an admin shop have unlimited stock, the player must set the stock of the shop to -1 to ignore any stock limitations. Setting a stock to -1 will only work on Admin Shops.
 
-Admin shops also DO NOT have a balance limitation and DO NOT collect balance from sales.
+Admin shops also DO NOT have a balance limitation and DO NOT collect the balance from sales.
 ***
 ### Market Regions
-Currently, market regions don't have a lot of functionality. These are used mainly to attempt and override other plugins to allow better support in protected regions.
+Market regions are rentable pre-set areas players can rent out and renew to gain access to whatever shops already exist within it. The system is left bare to allow easy extensions via configuration and/or API usage.
 
-To make a region, the command **/ds sm** must be used to enter selection mode. Similar to [WorldEdit](https://dev.bukkit.org/projects/worldedit), the player must select a high and low point using the left and right click actions to create a cuboid/rectangular selection. Once completed, the player must run the **/ds cmr <region name>** command to create the region.
+*It is recommended to fill a region with shops before actually creating the region to avoid confusion on the instructions below.*
+
+To make a region, the command **/ds sm** must be used to enter selection mode. Similar to [WorldEdit](https://dev.bukkit.org/projects/worldedit), the player must select a high and low point using the left and right-click actions to create a cuboid/rectangular selection. Once completed, the player must run the **/ds cmr <region name>** command to create the region.
 ***
 ### Hooks
-Currently PlotSquared and PlaceholderAPI are the only two plugins automatically hooked into by DisplayShops.
+Currently, PlotSquared and PlaceholderAPI are the only two plugins automatically hooked into by DisplayShops.
 
 All PlaceholderAPI values are replaced in certain areas of the plugin, but some new existing PlaceholderAPI placeholders created by DisplayShops are:
 | Placeholder  | Description |
