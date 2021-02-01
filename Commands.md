@@ -7,8 +7,8 @@
 | :---: | :---: |
 | /displayshops buy | Purchases one shop creation item from the server directly using the price 'creation-item-price' defined in the 'config.yml' |
 | /displayshops delete | Deletes the shop currently in-sight. This will only follow through if the player has ownership or administrator permissions over the shop. |
-| /displayshops [rent/renew] | Rents or renews the market region located at the player's current location. |
-| /displayshops [rent/renew] [id] | Rents or renews the market region entered. |
+| /displayshops [rent/renew/time] | Rents, renews, or views remaining time the market region located at the player's current location. |
+| /displayshops [rent/renew/time] [id] | Rents, renews, or views remaining time the market region entered. |
 
 ## Admin Commands
 | Command  | Description |
