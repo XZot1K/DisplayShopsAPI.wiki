@@ -14,7 +14,7 @@
 | displayshops.stock.[amount] | This adjusts how much stock a player can have in all their shops. |
 | displayshops.bbm.[material] | This enables the player to unlock particular materials in the base-block selection menu. |
 | displayshops.bbm.* | This enables the player to unlock all materials in the base-block selection menu. |
-| displayshops.rent | This enables the player to utilize the market region rent/renew command. |
+| displayshops.rent | This enables the player to utilize the market region rent/renew/time command. |
 
 ## Admin Permissions
 | Permission  | Description |
