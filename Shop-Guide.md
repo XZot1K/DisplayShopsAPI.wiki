@@ -54,7 +54,9 @@ Market regions are rentable pre-set areas players can rent out and renew to gain
 
 *It is recommended to fill a region with shops before actually creating the region to avoid confusion on the instructions below.*
 
-To make a region, the command **/ds sm** must be used to enter selection mode. Similar to [WorldEdit](https://dev.bukkit.org/projects/worldedit), the player must select a high and low point using the left and right-click actions to create a cuboid/rectangular selection. Once completed, the player must run the **/ds cmr <region name>** command to create the region.
+To make a region, the command `/ds sm` must be used to enter selection mode. Similar to [WorldEdit](https://dev.bukkit.org/projects/worldedit), the player must select a high and low point using the left and right-click actions to create a cuboid/rectangular selection. Once completed, the player must run the `/ds cmr <region name>` command to create the region.
+
+Once the region is fully created, the player can either utilize the region's name or stand within the region while initiating the `/ds rent <region>` or `/ds rent` command. This will rent the region for that player, the player can utilize the same concept and method to renew their region. Admins can utilize the `/ds reset <region>` or `/ds reset`, if within the region, to reset its instance and wipe the region back to its standard form.
 ***
 ### Hooks
 Currently, PlotSquared and PlaceholderAPI are the only two plugins automatically hooked into by DisplayShops.
