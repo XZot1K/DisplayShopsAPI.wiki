@@ -10,6 +10,7 @@
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
 | displayshops.help | Allows the sender to view the user help message. |
 | displayshops.limit.[amount] | This adjusts how many shops the player can have at one time (Does NOT affect existing shops). |
+| displayshops.rlimit.[amount] | This adjusts how many rented market regions the player can have at one time (Does NOT affect existing rented regions). |
 | displayshops.pm.[modifier] | This discounts the player's promotion price by the modifier. |
 | displayshops.stock.[amount] | This adjusts how much stock a player can have in all their shops. |
 | displayshops.bbm.[material] | This enables the player to unlock particular materials in the base-block selection menu. |
@@ -37,6 +38,7 @@
 | displayshops.cleanup | Allows the player to use the shop cleanup command. |
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 | displayshops.limit.* | Provides unlimited shops for the player. |
+| displayshops.rlimit.*  | Provides unlimited rented market regions for the player. |
 | displayshops.stock.max | Allows the player to have unlimited amounts of stock in any of their shops. |
 | displayshops.bbmaccess | Allows the player to unlock/lock all base-block materials for a player using the unlock/lock commands. |
 | displayshops.clear | Allows the sender to use the clear command to remove all shops from a defined world. |
