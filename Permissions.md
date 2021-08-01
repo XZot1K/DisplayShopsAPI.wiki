@@ -36,6 +36,7 @@
 | displayshops.cdbypass | Allows the player to bypass any cooldowns the plugin uses. |
 | displayshops.info | Allows the player to see information about the current plugin build. |
 | displayshops.cleanup | Allows the player to use the shop cleanup command. |
+| displayshops.cdb | Allows the player to use the shop cdb command. |
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 | displayshops.limit.* | Provides unlimited shops for the player. |
 | displayshops.rlimit.*  | Provides unlimited rented market regions for the player. |
