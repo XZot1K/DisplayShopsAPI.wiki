@@ -46,3 +46,4 @@
 | displayshops.reset | This enables the sender to utilize the market region reset command. |
 | displayshops.rentadmin | This enables an admin player to extend the rent of market regions even if they are already rented. |
 | displayshops.bypass | This allows the player to bypass all economy transaction fees. |
+| displayshops.block | This allows the player to block the item in-hand from being sold in shops. |
