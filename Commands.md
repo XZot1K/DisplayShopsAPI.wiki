@@ -36,4 +36,4 @@
 | /displayshops cdb | Cleans all the entire database of invalid data that is no longer needed. |
 | /displayshops reset | Resets the market region at the player's current location (Clears shops, rent, etc.). |
 | /displayshops reset [id] | Resets the market region entered (Clears shops, rent, etc.). |
-| /displayshops [block/unblock] [id] | Blocks and un-blocks the held item from being sold in shops. |
+| /displayshops [block/unblock] | Blocks and un-blocks the held item from being sold in shops. |
