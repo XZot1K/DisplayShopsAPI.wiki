@@ -16,6 +16,8 @@
 | displayshops.bbm.[material] | This enables the player to unlock particular materials in the base-block selection menu. |
 | displayshops.bbm.* | This enables the player to unlock all materials in the base-block selection menu. |
 | displayshops.rent | This enables the player to utilize the market region rent/renew/time command. |
+| displayshops.description | Allows the player to modify a shop's description. |
+| displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 
 ## Admin Permissions
 | Permission  | Description |
@@ -37,7 +39,6 @@
 | displayshops.info | Allows the player to see information about the current plugin build. |
 | displayshops.cleanup | Allows the player to use the shop cleanup command. |
 | displayshops.cdb | Allows the player to use the shop cdb command. |
-| displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 | displayshops.limit.* | Provides unlimited shops for the player. |
 | displayshops.rlimit.*  | Provides unlimited rented market regions for the player. |
 | displayshops.stock.max | Allows the player to have unlimited amounts of stock in any of their shops. |
