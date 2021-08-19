@@ -18,6 +18,7 @@
 | displayshops.rent | This enables the player to utilize the market region rent/renew/time command. |
 | displayshops.description | Allows the player to modify a shop's description. |
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
+| displayshops.advertise | Allows the player to advertise their shop via command. |
 
 ## Admin Permissions
 | Permission  | Description |
