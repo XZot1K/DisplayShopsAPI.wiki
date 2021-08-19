@@ -9,6 +9,7 @@
 | /displayshops delete | Deletes the shop currently in-sight. This will only follow through if the player has ownership or administrator permissions over the shop. |
 | /displayshops [rent/renew/time] | Rents, renews, or views remaining time the market region located at the player's current location. |
 | /displayshops [rent/renew/time] [id] | Rents, renews, or views remaining time the market region entered. |
+| /displayshops advertise | Advertises the shop that is currently in sight. |
 
 ## Admin Commands
 | Command  | Description |
