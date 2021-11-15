@@ -10,6 +10,7 @@
 | /displayshops [rent/renew/time] | Rents, renews, or views remaining time the market region located at the player's current location. |
 | /displayshops [rent/renew/time] [id] | Rents, renews, or views remaining time the market region entered. |
 | /displayshops advertise | Advertises the shop that is currently in sight. |
+| /displayshops notify | Toggles shop sale notifications for the sender. |
 
 ## Admin Commands
 | Command  | Description |
