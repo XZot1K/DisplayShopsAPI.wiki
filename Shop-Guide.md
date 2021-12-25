@@ -66,3 +66,5 @@ All PlaceholderAPI values are replaced in certain areas of the plugin, but some 
 | :---: | :---: |
 | %displayshops_limit% | Gets how many functioning shops a player can have at one time. (Returns -1 if the player has no limit) |
 | %displayshops_count% | Gets how many functioning shops a player currently has. |
+| %displayshops_mrowner_<region>% | Gets the name of the renter where <region> is the market region name (If there is no renter, the placeholder will be replaced with "---"). |
+| %displayshops_mrtime_<region>% | Gets the remaining time until a market region expires where <region> is the market region name. |
