@@ -45,7 +45,7 @@ Each shop can be fully customized to its owner's style, needs, and wants. The mo
 ### Admin Shops
 Admin shops are a shop that has no owner, in short. To make an admin shop, a player must create a shop then look at it and run the **/ds admin** command to convert the shop to admin mode.
 
-By default, admin shops DO NOT have unlimited stock. In order to make an admin shop have unlimited stock, the player must set the stock of the shop to -1 to ignore any stock limitations. Setting a stock to -1 will only work on Admin Shops.
+By default, admin shops DO NOT have unlimited stock. In order to make an admin shop have unlimited stock, the player must set the stock of the shop to -1 to ignore any stock limitations. Setting a stock to -1 will only work on Admin Shops. **/ds stock -1**
 
 Admin shops also DO NOT have a balance limitation and DO NOT collect the balance from sales.
 ***
