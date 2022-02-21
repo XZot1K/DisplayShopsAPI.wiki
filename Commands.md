@@ -11,7 +11,7 @@
 | /displayshops [rent/renew/time] [id] | Rents, renews, or views remaining time the market region entered. |
 | /displayshops advertise | Advertises the shop that is currently in sight. |
 | /displayshops visit | Opens the shop visit menu. |
-| /displayshops visit filter <key> | Opens the shop visit menu /w the specified filter in mind. |
+| /displayshops visit filter [key] | Opens the shop visit menu /w the specified filter in mind. |
 | /displayshops notify | Toggles shop sale notifications for the sender. |
 
 ## Admin Commands
