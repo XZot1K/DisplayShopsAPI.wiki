@@ -20,6 +20,8 @@
 | displayshops.assistants | Allows the player to add/remove assistants from a shop as long as access to the edit menu is provided. |
 | displayshops.advertise | Allows the player to advertise their shop via command. |
 | displayshops.notify | Allows the player to toggle shop sale notifications for themselves. |
+| displayshops.buyprice | Allows the player to set the buy price of a shop they can access via command. |
+| displayshops.sellprice | Allows the player to set the sell price of a shop they can access via command. |
 
 ## Admin Permissions
 | Permission  | Description |
