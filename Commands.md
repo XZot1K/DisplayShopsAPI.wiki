@@ -13,6 +13,7 @@
 | /displayshops visit | Opens the shop visit menu. |
 | /displayshops visit filter [key] | Opens the shop visit menu /w the specified filter in mind. |
 | /displayshops notify | Toggles shop sale notifications for the sender. |
+| /displayshops [buyprice/sellprice] [price] | Sets the buy/sell price of the shop in view (if accessible by the player). |
 
 ## Admin Commands
 | Command  | Description |
