@@ -34,6 +34,8 @@
 | /displayshops [createmarketregion/cmr] [id] | Creates a new market region using an existing region obtained from selection mode and the defined ID. The argument 'createmarketregion' or 'cmr' can be used here. |
 | /displayshops [deletemarketregion/dmr] [id] | Deletes an existing market region at the defined ID. The argument 'deletemarketregion' or 'dmr' can be used here. |
 | /displayshops [marketregionlist/mrl] | Obtains a full list of all existing market region IDs. The argument 'marketregionlist' or 'mrl' can be used here. |
+| /displayshops cost [region] [cost] | Sets the initial rent cost of the defined region (if no region is specified, then the current location is used). |
+| /displayshops [renewcost/rcost] [region] [cost] | Sets the rent renewal cost of the defined region (if no region is specified, then the current location is used). |
 | /displayshops unlock [player] | Unlocks all base-block materials for the provided player. |
 | /displayshops lock [player] | Locks all base-block materials for the provided player. |
 | /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
