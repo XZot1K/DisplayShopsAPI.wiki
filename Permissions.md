@@ -50,5 +50,7 @@
 | displayshops.clear | Allows the sender to use the clear command to remove all shops from a defined world. |
 | displayshops.reset | This enables the sender to utilize the market region reset command. |
 | displayshops.rentadmin | This enables an admin player to extend the rent of market regions even if they are already rented. |
+| displayshops.cost | Allows the player to use the market region rent cost command. |
+| displayshops.rcost | Allows the player to use the market region rent renewal cost command. |
 | displayshops.bypass | This allows the player to bypass all economy transaction fees. |
 | displayshops.block | This allows the player to block/un-block the item in-hand from being sold in shops. |
