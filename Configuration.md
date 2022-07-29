@@ -13,10 +13,10 @@ _Floating options are simply the options that don't belong to a section like `bu
 | filler-material | Text | The material that will fill empty slots. |
 ### Button Actions
 _Button actions are the sub-sections under the `buttons` section which represent all the different actions able to be performed._
-| Identifier | Description |
-| ------------- | ------------- |
-| mode-switch-slot | Cycles through the different modes and sets the currently shown to the shop's current mode. |
-| management | Opens the management inventory/gui associated to the current shop. |
+| Identifier | GUI | Description |
+| ------------- | ------------- | ------------- |
+| mode-switch-slot | Edit | Cycles through the different modes and sets the currently shown to the shop's current mode. |
+| management | Edit | Opens the management inventory/gui associated to the current shop. |
 ### Button Options
 | Identifier  | Type | Description |
 | ------------- | ------------- | ------------- |
