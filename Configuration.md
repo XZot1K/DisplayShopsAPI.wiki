@@ -18,6 +18,7 @@ _Button actions are the sub-sections under the `buttons` section which represent
 | mode-switch-slot | Edit | Cycles through the different modes and sets the currently shown to the shop's current mode. |
 | management | Edit | Opens the management inventory/gui associated to the current shop. |
 ### Button Options
+_The options defined below are unique to each button in an inventory/gui. In addition, a button does **NOT** require each option. For example, a button may be defined with just `material` and `name`, if desired._
 | Identifier  | Type | Description |
 | ------------- | ------------- | ------------- |
 | slot | Integer | Location from 0-53 where the item will appear in the inventory/gui. |
