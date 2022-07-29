@@ -1,4 +1,6 @@
-
+***
+### _This documentation is only valid for DisplayShops **1.6.9** and up._
+***
 ## Menu Configuration
 
 ### Notes
