@@ -1,12 +1,11 @@
-***
 ### _This documentation is only valid for DisplayShops **1.6.9** and up._
-***
 ## Menu Configuration
-
+***
 ### Notes
 * The `material` or `filler-material` must follow the format `<material>` or `<material>:<durability>` and can be disabled by setting it to `""` or `"AIR"`.
 
 * A `material` or `filler-material` option can be set to `"PLAYER_HEAD:<id>"` or `"PLAYER_HEAD:<texture>"` to obtain custom heads. Keep in mind this could be slow or harm the flow the GUI experience. In addition, [Head Database](https://www.spigotmc.org/resources/head-database.14280/) heads can be used by setting the `<id>` portion to the id of a head's id from its database.
+***
 
 ### Floating Options
 _Floating options are simply the options that don't belong to a section like `buttons`._
@@ -15,12 +14,32 @@ _Floating options are simply the options that don't belong to a section like `bu
 | title | Text | The title of the inventory/menu. |
 | size | Integer | Inventory size that must also be equal to 5 or otherwise divisible by 9 up to 54. |
 | filler-material | Text | The material that will fill empty slots. |
+***
+
 ### Button Actions
 _Button actions are the sub-sections under the `buttons` section which represent all the different actions able to be performed._
-| Identifier | GUI | Description |
-| ------------- | ------------- | ------------- |
-| mode-switch-slot | Edit | Cycles through the different modes and sets the currently shown to the shop's current mode. |
-| management | Edit | Opens the management inventory/gui associated to the current shop. |
+
+**Edit Menu/GUI**
+| Identifier | Description |
+| ------------- | ------------- |
+| mode-switch-slot | Cycles through the different modes and sets the currently shown to the shop's current mode. |
+| management | Opens the management inventory/gui associated to the current shop. |
+
+**Management Menu/GUI**
+| Identifier | Description |
+| ------------- | ------------- |
+| buy-price | Displays current and allows adjustment to the shop's buy price. |
+| sell-price | Displays current and allows adjustment to the shop's sell price. |
+
+**Settings Menu/GUI**
+| Identifier | Description |
+| ------------- | ------------- |
+
+**Assistants Menu/GUI**
+| Identifier | Description |
+| ------------- | ------------- |
+
+***
 ### Button Options
 _The options defined below are unique to each button in an inventory/gui. In addition, a button does **NOT** require each option. For example, a button may be defined with just `material` and `name`, if desired._
 | Identifier  | Type | Description |
