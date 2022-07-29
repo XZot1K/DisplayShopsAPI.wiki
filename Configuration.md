@@ -5,7 +5,7 @@
 * The `material` or `filler-material` must follow the format `<material>` or `<material>:<durability>` and can be disabled by setting it to `""` or `"AIR"`.
 
 ### Floating Options
-_Floating options are simply the options that don't belong to a section like "buttons"._
+_Floating options are simply the options that don't belong to a section like `buttons`._
 |  Identifier   |      Type     |  Description  |
 | ------------- | ------------- | ------------- |
 | title | Text | The title of the inventory/menu. |
