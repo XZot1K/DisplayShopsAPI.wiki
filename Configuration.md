@@ -1,6 +1,8 @@
 
-
 ## Menu Configuration
+
+### Notes
+* The `material` or `filler-material` must follow the format `<material>` or `<material>:<durability>` and can be disabled by setting it to "" or "AIR".
 
 ### Floating Options
 _Floating options are simply the options that don't belong to a section like "buttons"._
@@ -8,9 +10,17 @@ _Floating options are simply the options that don't belong to a section like "bu
 | ------------- | ------------- | ------------- |
 | title | Text | The title of the inventory/menu. |
 | size | Integer | Inventory size that must also be equal to 5 or otherwise divisible by 9 up to 54. |
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| filler-material | Text | The material that will fill empty slots. |
+### Button Actions
+_Button actions are the sub-sections under the `buttons` section which represent all the different actions able to be performed._
+| Identifier  | Type | Description |
+| ------------- | ------------- | ------------- |
+| slot | Integer | Location from 0-53 where the item will appear in the inventory/gui. |
+| material | Text | The material and durability (Durability is optional) of the item/button. |
+| amount | Integer | The stack size of the item/button. |
+| custom-model-data | Integer | The custom model data of the item/button. |
+| enchants | Text List | A list of enchants for the item in the format `<enchant>:<level>` |
+| hide-enchants | Boolean | True or False option to hide the enchant text on the item/button. |
+| hide-attributes | Boolean | True or False option to hide the attributes (this includes potion effects) text on the item/button. |
+| name | Text | Color translatable text used as the item/button name. |
+| lore | Text List | Color translatable list of text used for the item/button lore. |
