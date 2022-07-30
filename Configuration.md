@@ -50,6 +50,7 @@ _Button actions are the sub-sections under the `buttons` section which represent
 | appearance | Allows adjustment to the shop's appearance (Base-Block). |
 | description | Displays current description and allows adjustment to it. |
 | delete | Begins the process of completely deleting the shop. |
+| close | Returns the player to the previous menu/GUI. |
 
 **Settings Menu/GUI**
 | Identifier | Description |
