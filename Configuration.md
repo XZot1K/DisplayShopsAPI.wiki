@@ -20,7 +20,7 @@ _Floating options are simply the options that don't belong to a section like `bu
 | title | Text | The title of the inventory/menu. |
 | size | Integer | Inventory size that must also be equal to 5 or otherwise divisible by 9 up to 54. |
 | filler-material | Text | The material that will fill empty slots. |
-| empty-slots | Integer List | All slots listed will remain empty, even if an item is set to be there. |
+| empty-slots | Integer List | All slots listed will remain empty, even if an item is set to be there. In menu that have pages, these are also the slots that are utilized for their per-page contents. |
 
 **Management Menu/GUI**
 |  Identifier   |      Type     |  Description  |
