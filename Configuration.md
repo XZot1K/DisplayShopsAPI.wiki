@@ -46,8 +46,10 @@ _Button actions are the sub-sections under the `buttons` section which represent
 | shop-trade-arrow | A display item to guide the player to use the item next to it. |
 | buy-price | Displays current buy price and allows adjustment to the shop's buy price. |
 | sell-price | Displays current sell price and allows adjustment to the shop's sell price. |
-| player-limit | Displays current per-player limit and allows adjustment to it. |
-| global-limit | Displays current global limit and allows adjustment to it. |
+| buy-player-limit | Displays current buy per-player limit and allows adjustment to it. |
+| sell-player-limit | Displays current sell per-player limit and allows adjustment to it. |
+| buy-global-limit | Displays current buy global limit and allows adjustment to it. |
+| sell-global-limit | Displays current sell global limit and allows adjustment to it. |
 | balance | Displays current balance and allows adjustment to it. |
 | appearance | Allows adjustment to the shop's appearance (Base-Block). |
 | description | Displays current description and allows adjustment to it. |
