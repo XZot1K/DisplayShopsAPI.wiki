@@ -30,12 +30,15 @@ _Button actions are the sub-sections under the `buttons` section which represent
 **Management Menu/GUI**
 | Identifier | Description |
 | ------------- | ------------- |
-| buy-price | Displays current and allows adjustment to the shop's buy price. |
-| sell-price | Displays current and allows adjustment to the shop's sell price. |
-| sell-price | Displays current and allows adjustment to the shop's sell price. |
-| unit-count | Displays current and allows adjustment to the shop's unit count. |
+| shop-item-arrow | A display item to guide the player to use the item next to it. |
+| shop-trade-arrow | A display item to guide the player to use the item next to it. |
+| buy-price | Displays current buy price and allows adjustment to the shop's buy price. |
+| sell-price | Displays current sell price and allows adjustment to the shop's sell price. |
+| player-limit | Displays current per-player limit and allows adjustment to it. |
+| global-limit | Displays current global limit and allows adjustment to it. |
+| balance | Displays current balance and allows adjustment to it. |
 | appearance | Allows adjustment to the shop's appearance (Base-Block). |
-| description | Displays current and allows adjustment to the shop's description. |
+| description | Displays current description and allows adjustment to it. |
 | delete | Begins the process of completely deleting the shop. |
 
 **Settings Menu/GUI**
