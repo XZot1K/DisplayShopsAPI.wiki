@@ -36,6 +36,8 @@ _Button actions are the sub-sections under the `buttons` section which represent
 | ------------- | ------------- |
 | mode-switch-slot | Cycles through the different modes and sets the currently shown to the shop's current mode. |
 | management | Opens the management inventory/gui associated to the current shop. |
+| settings | Opens the settings inventory/gui associated to the current shop. |
+| assistants | Opens the assistant management inventory/gui associated to the current shop. |
 
 **Management Menu/GUI**
 | Identifier | Description |
