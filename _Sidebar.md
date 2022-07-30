@@ -6,6 +6,9 @@
 * [Permissions](https://github.com/XZot1K/DisplayShopsAPI/wiki/permissions)
 * [How Does It Work?](https://github.com/XZot1K/DisplayShopsAPI/wiki/shop-guide)
 
+**Configuration**
+* [Menu Configuration](https://github.com/XZot1K/DisplayShopsAPI/wiki/menu-configuration)
+
 **Advanced Help**
 * [Developer API](https://github.com/XZot1K/DisplayShopsAPI/wiki/developer-api)
 
