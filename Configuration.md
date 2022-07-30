@@ -72,7 +72,6 @@ _The options defined below are unique to each button in an inventory/gui. In add
 | amount | Integer | The stack size of the item/button. |
 | custom-model-data | Integer | The custom model data of the item/button. |
 | enchants | Text List | A list of enchants for the item in the format `<enchant>:<level>` |
-| hide-enchants | Boolean | True or False option to hide the enchant text on the item/button. |
-| hide-attributes | Boolean | True or False option to hide the attributes (this includes potion effects) text on the item/button. |
+| flags | Text List | A list of all flags to apply to the item/button. |
 | name | Text | Color translatable text used as the item/button name. |
 | lore | Text List | Color translatable list of text used for the item/button lore. |
