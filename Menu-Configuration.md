@@ -3,7 +3,7 @@
 ### Notes
 * The `material` or `filler-material` must follow the format `<material>` or `<material>:<durability>` and can be disabled by setting it to `""` or `"AIR"`.
 
-* A `material` or `filler-material` option can be set to `"PLAYER_HEAD:<id>"` or `"PLAYER_HEAD:<texture>"` to obtain custom heads. Keep in mind this could be slow or harm the flow the GUI experience. In addition, [Head Database](https://www.spigotmc.org/resources/head-database.14280/) heads can be used by setting the `<id>` portion to the id of a head's id from its database.
+* A `material` or `filler-material` option can be set to `"HEAD:<id>"` or `"HEAD:<texture>"` to obtain custom heads. Keep in mind this could be slow or harm the flow the GUI experience. In addition, [Head Database](https://www.spigotmc.org/resources/head-database.14280/) heads can be used by setting the `<id>` portion to the id of a head's id from its database.
 
 * If a shop mode is set to `Multi`, some features like the `unit-count`, `buy-price`, or `sell-price` actions will open an addition menu/GUI to select a specific item being sold.
 
