@@ -11,11 +11,21 @@
 
 ### Floating Options
 _Floating options are simply the options that don't belong to a section like `buttons`._
+
+**All GUIs (Global)**
 |  Identifier   |      Type     |  Description  |
 | ------------- | ------------- | ------------- |
 | title | Text | The title of the inventory/menu. |
 | size | Integer | Inventory size that must also be equal to 5 or otherwise divisible by 9 up to 54. |
 | filler-material | Text | The material that will fill empty slots. |
+
+**Management Menu/GUI**
+|  Identifier   |      Type     |  Description  |
+| ------------- | ------------- | ------------- |
+| shop-item-slot | Integer | Slot where the shop's item being sold is displayed. |
+| shop-trade-slot | Integer | Slot where the shop's item wanted as trade is displayed. |
+| item-change-material | Text | Material of the shop item or trade item will be set to during selection. |
+| item-change-name | Text | The name that will be used for item replacement during selection. |
 ***
 
 ### Button Actions
