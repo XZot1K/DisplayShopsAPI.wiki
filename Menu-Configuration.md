@@ -24,8 +24,8 @@ _Floating options are simply the options that don't belong to a section like `bu
 **Management Menu/GUI**
 |  Identifier   |      Type     |  Description  |
 | ------------- | ------------- | ------------- |
-| shop-item-slot | Integer | Slot where the shop's item being sold is displayed. |
-| shop-trade-slot | Integer | Slot where the shop's item wanted as trade is displayed. |
+| sale-item-slot | Integer | Slot where the shop's item being sold is displayed. |
+| trade-item-slot | Integer | Slot where the shop's item wanted as trade is displayed. |
 | item-change-material | Text | Material of the shop item or trade item will be set to during selection. |
 | item-change-name | Text | The name that will be used for item replacement during selection. |
 ***
