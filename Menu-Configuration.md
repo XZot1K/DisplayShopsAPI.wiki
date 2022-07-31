@@ -54,7 +54,7 @@ _Button actions are the sub-sections under the `buttons` section which represent
 | sell-global-limit | Displays current sell global limit and allows adjustment to it. |
 | balance | Displays current balance and allows adjustment to it. |
 | appearance | Allows adjustment to the shop's appearance (Base-Block). |
-| description | Displays current description and allows adjustment to it. |
+| description | Displays current description and allows adjustment to it. An empty line is automatically inserted after the description line to fix tool-tip spacing. |
 | delete | Begins the process of completely deleting the shop. |
 | close | Returns the player to the previous menu/GUI. |
 
