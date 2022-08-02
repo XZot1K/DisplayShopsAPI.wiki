@@ -33,7 +33,7 @@ _Floating options are simply the options that don't belong to a section like `bu
 **Amount Selector Menu/GUI**
 | Identifier | Description |
 | ------------- | ------------- |
-| custom-amount-entry | This is a unique section that customizes the per-menu anvil custom entry menu takes a `title`, `text`, and its own `buttons` section containing the `return` and `apply` buttons. |
+| custom-amount-entry | This is a unique section that customizes the per-menu anvil custom entry menu takes a `title`, `text`, and `invalid` option. The `text` and `invalid` will be used in the entry box. |
 
 
 ### Button Actions
