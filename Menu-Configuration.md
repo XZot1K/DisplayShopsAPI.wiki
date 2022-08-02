@@ -30,6 +30,12 @@ _Floating options are simply the options that don't belong to a section like `bu
 | item-change-name | Text | The name that will be used for item replacement during selection. |
 ***
 
+**Amount Selector Menu/GUI**
+| Identifier | Description |
+| ------------- | ------------- |
+| custom-amount-entry | This is a unique section that customizes the per-menu anvil custom entry menu takes a `title`, `text`, and its own `buttons` section containing the `return` and `apply` buttons. |
+
+
 ### Button Actions
 _Button actions are the sub-sections under the `buttons` section which represent all the different actions able to be performed._
 
