@@ -22,6 +22,8 @@
 | displayshops.notify | Allows the player to toggle shop sale notifications for themselves. |
 | displayshops.buyprice | Allows the player to set the buy price of a shop they can access via command. |
 | displayshops.sellprice | Allows the player to set the sell price of a shop they can access via command. |
+| displayshops.withdraw | Allows the player to use the withdraw stock command. |
+| displayshops.deposit | Allows the player to use the deposit stock command. |
 
 ## Admin Permissions
 | Permission  | Description |
