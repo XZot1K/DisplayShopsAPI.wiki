@@ -13,7 +13,7 @@
 | /displayshops visit | Opens the shop visit menu. |
 | /displayshops visit filter [key] | Opens the shop visit menu /w the specified filter in mind. |
 | /displayshops notify | Toggles shop sale notifications for the sender. |
-| /displayshops [withdraw/depsoit] [amount] | Withdraws/Deposits stock from/into the shop (if accessible by the player). |
+| /displayshops [withdraw/deposit] [amount] | Withdraws/Deposits stock from/into the shop (if accessible by the player). |
 
 ## Admin Commands
 | Command  | Description |
