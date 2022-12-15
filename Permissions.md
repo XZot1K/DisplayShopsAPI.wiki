@@ -24,6 +24,8 @@
 | displayshops.sellprice | Allows the player to set the sell price of a shop they can access via command. |
 | displayshops.withdraw | Allows the player to use the withdraw stock command. |
 | displayshops.deposit | Allows the player to use the deposit stock command. |
+| displayshops.balwithdraw | Allows the player to use the withdraw balance command. |
+| displayshops.baldeposit | Allows the player to use the deposit deposit command. |
 
 ## Admin Permissions
 | Permission  | Description |
