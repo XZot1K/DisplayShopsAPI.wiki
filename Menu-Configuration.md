@@ -1,4 +1,4 @@
-### _This documentation is only valid for DisplayShops **1.6.9** and up._
+### _This documentation is only valid for DisplayShops **2.0** and up._
 ***
 ### Notes
 * The `material` or `filler-material` must follow the format `<material>` or `<material>:<durability>` and can be disabled by setting it to `""` or `"AIR"`.
