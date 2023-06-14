@@ -7,6 +7,7 @@
 | displayshops.delete | Allows the player to delete owned shops. |
 | displayshops.craft | Allows the player to craft the shop creation item. |
 | displayshops.visit | Allows the player to teleport to a safe location near a shop. |
+| displayshops.edit | Allows the player to edit a shop they own or are an assistant for. |
 | displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
 | displayshops.help | Allows the sender to view the user help message. |
 | displayshops.limit.[amount] | This adjusts how many shops the player can have at one time (Does NOT affect existing shops). |
@@ -34,7 +35,7 @@
 | displayshops.admin | Allows the player to set the shop in their line of sight to admin mode and bypass the visit command charge. |
 | displayshops.give | Allows the sender to give display shop creation items to players. |
 | displayshops.reload | Allows the sender to reload the shops, configurations, etc. |
-| displayshops.edit | Allows the player to do anything to any shop without being the rightful owner. |
+| displayshops.adminedit | Allows the player to do anything to any shop without being the rightful owner. |
 | displayshops.stock | Allows the player to set the stock of the shop they are looking at. |
 | displayshops.owner | Allows the player to set the owner of the shop they are looking at. |
 | displayshops.cmr | Allows the player to create a market region. |
