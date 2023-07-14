@@ -8,7 +8,8 @@
 | displayshops.craft | Allows the player to craft the shop creation item. |
 | displayshops.visit | Allows the player to teleport to a safe location near a shop. |
 | displayshops.edit | Allows the player to edit a shop they own or are an assistant for. |
-| displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. |
+| displayshops.copy | Allows the player to obtain an ID from a shop currently in view through command. **(This was removed in v2.0+)** |
+| displayshops.id | Allows the player to retrieve the ID of a shop in view. **(This was added in v2.0+)** |
 | displayshops.help | Allows the sender to view the user help message. |
 | displayshops.limit.[amount] | This adjusts how many shops the player can have at one time (Does NOT affect existing shops). |
 | displayshops.rlimit.[amount] | This adjusts how many rented market regions the player can have at one time (Does NOT affect existing rented regions). |
