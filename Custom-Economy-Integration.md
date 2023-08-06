@@ -40,5 +40,7 @@ Premade injections like [PlayerPoints](https://www.spigotmc.org/resources/player
 In addition, when accomplishing other tasks using the DisplayShops API the following code can be utilized to perform economy calls based on a shop's chosen currency (`getBalance()` is of course just one of the accessible methods):
 ```java
 EcoHook ecoHook = DisplayShops.getPluginInstance().getEconomyHandler().getEcoHook(shop.getCurrencyType());
-if (ecoHook != null) return ecoHook.getBalance(player.getUniqueId());
+if (ecoHook != null) return;
+
+double balance = ecoHook.getBalance(player.getUniqueId());
 ```
