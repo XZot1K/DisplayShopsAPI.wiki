@@ -1,0 +1,38 @@
+## This Documentation only applies to DisplayShops v2.0
+
+ To implement your own Economy into DisplayShops, first access the EconomyHandler (EcoHandler) using the following:
+```java
+EcoHandler ecoHandler = DisplayShops.getPluginInstance().getEconomyHandler()
+```
+
+Now to register your economy, use the following (For this example, Vault is used to show what logic is required):
+```java
+getEconomyRegistry().put("vault", new EcoHook() {
+    @Override
+    public String getSingularName() {return getVaultEconomy().currencyNameSingular();}
+
+    @Override
+    public String getPluralName() {return getVaultEconomy().currencyNamePlural();}
+
+    @Override
+    public boolean deposit(@NotNull UUID playerUniqueId, double amount) {
+        final OfflinePlayer offlinePlayer = INSTANCE.getServer().getOfflinePlayer(playerUniqueId);
+        return getVaultEconomy().depositPlayer(offlinePlayer, amount).transactionSuccess();
+    }
+
+    @Override
+    public boolean withdraw(@NotNull UUID playerUniqueId, double amount) {
+        final OfflinePlayer offlinePlayer = INSTANCE.getServer().getOfflinePlayer(playerUniqueId);
+        return getVaultEconomy().withdrawPlayer(offlinePlayer, amount).transactionSuccess();
+    }
+
+    @Override
+    public double getBalance(@NotNull UUID playerUniqueId) {
+        final OfflinePlayer offlinePlayer = INSTANCE.getServer().getOfflinePlayer(playerUniqueId);
+        return getVaultEconomy().getBalance(offlinePlayer);
+    }
+}
+```
+That's it! Once this is done, your economy has its own `EcoHook` injected into the DisplayShops EconomyHandler registry. From this point on, DisplayShops will allow the player to select the economy within their Shop's edit menu as the accepted currency.
+
+Premade injections like [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) and [EcoBits](https://www.spigotmc.org/resources/ecobits-%E2%AD%95-create-custom-currencies-%E2%9C%85-improve-your-monetization-%E2%9C%A8-supports-shops-mysql.109967/) that may have multiple economies can have specific economies specified within a blacklist to prevent them from being used by players for their shops.
