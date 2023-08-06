@@ -12,5 +12,8 @@
 **Advanced Help**
 * [Developer API](https://github.com/XZot1K/DisplayShopsAPI/wiki/developer-api)
 
+**DisplayShops 2.0**
+* [Custom Economy Integration API](https://github.com/XZot1K/DisplayShopsAPI/wiki/Custom-Economy-Integration)
+
 **I Need Help!**
 * [Contact](https://discord.gg/pzAsqsZ)
