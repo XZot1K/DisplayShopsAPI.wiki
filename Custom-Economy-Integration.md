@@ -36,3 +36,9 @@ getEconomyRegistry().put("vault", new EcoHook() {
 That's it! Once this is done, your economy has its own `EcoHook` injected into the DisplayShops EconomyHandler registry. From this point on, DisplayShops will allow the player to select the economy within their Shop's edit menu as the accepted currency.
 
 Premade injections like [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) and [EcoBits](https://www.spigotmc.org/resources/ecobits-%E2%AD%95-create-custom-currencies-%E2%9C%85-improve-your-monetization-%E2%9C%A8-supports-shops-mysql.109967/) that may have multiple economies can have specific economies specified within a blacklist to prevent them from being used by players for their shops.
+
+In addition, when accomplishing other tasks using the DisplayShops API the following code can be utilized to perform economy calls based on a shop's chosen currency (`getBalance()` is of course just one of the accessible methods):
+```java
+EcoHook ecoHook = DisplayShops.getPluginInstance().getEconomyHandler().getEcoHook(shop.getCurrencyType());
+if (ecoHook != null) return ecoHook.getBalance(player.getUniqueId());
+```
