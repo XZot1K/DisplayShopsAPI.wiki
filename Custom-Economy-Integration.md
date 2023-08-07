@@ -21,15 +21,30 @@ getEconomyRegistry().put("vault", new EcoHook() {
     }
 
     @Override
+    public boolean deposit(@NotNull OfflinePlayer player, double amount) {
+        return getVaultEconomy().depositPlayer(player, amount).transactionSuccess();
+    }
+
+    @Override
     public boolean withdraw(@NotNull UUID playerUniqueId, double amount) {
         final OfflinePlayer offlinePlayer = INSTANCE.getServer().getOfflinePlayer(playerUniqueId);
         return getVaultEconomy().withdrawPlayer(offlinePlayer, amount).transactionSuccess();
     }
 
     @Override
+    public boolean withdraw(@NotNull OfflinePlayer player, double amount) {
+        return getVaultEconomy().withdrawPlayer(player, amount).transactionSuccess();
+    }
+
+    @Override
     public double getBalance(@NotNull UUID playerUniqueId) {
         final OfflinePlayer offlinePlayer = INSTANCE.getServer().getOfflinePlayer(playerUniqueId);
         return getVaultEconomy().getBalance(offlinePlayer);
+    }
+
+    @Override
+    public double getBalance(@NotNull OfflinePlayer player) {
+        return getVaultEconomy().getBalance(player);
     }
 }
 ```
