@@ -7,7 +7,7 @@ EcoHandler ecoHandler = DisplayShops.getPluginInstance().getEconomyHandler()
 
 Now to register your economy, use the following (For this example, Vault is used to show what logic is required):
 ```java
-getEconomyRegistry().put("vault", new EcoHook() {
+ecoHandler.getEconomyRegistry().put("vault", new EcoHook() {
     @Override
     public String getSingularName() {return getVaultEconomy().currencyNameSingular();}
 
