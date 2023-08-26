@@ -59,6 +59,8 @@ currency-settings:
 ```
 Ensure the name, in this case `Vault`, is set to the name of your custom currency (case-sensitive).
 
+If you would like the currency to be used by default simply set the `default-currency-type` option to the name of your custom currency in the same `config.yml`.
+
 That's it! Once this is done, your economy has its own `EcoHook` injected into the DisplayShops EconomyHandler registry. From this point on, DisplayShops will allow the player to select the economy within their Shop's edit menu as the accepted currency.
 
 Premade injections like [PlayerPoints](https://www.spigotmc.org/resources/playerpoints.80745/) and [EcoBits](https://www.spigotmc.org/resources/ecobits-%E2%AD%95-create-custom-currencies-%E2%9C%85-improve-your-monetization-%E2%9C%A8-supports-shops-mysql.109967/) that may have multiple economies can have specific economies specified within a blacklist to prevent them from being used by players for their shops.
