@@ -41,7 +41,7 @@ new EcoHook("Vault") {
     public double getBalance(@NotNull OfflinePlayer player) {
         return getVaultEconomy().getBalance(player);
     }
-}
+};
 ```
 ## Configuring Currency Appearance (Optional)
 If you would like to configure the Appearance of the currency, such as the symbol or display name, from the code, then override the following methods:
