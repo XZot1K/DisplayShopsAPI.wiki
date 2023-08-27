@@ -82,3 +82,6 @@ if (ecoHook != null) return;
 
 double balance = ecoHook.getBalance(player.getUniqueId());
 ```
+***
+## Example Project Code
+A [Simple Economy Plugin](https://github.com/XZot1K/SimpleEconomy) was made showing specifically how to tackle this task.
