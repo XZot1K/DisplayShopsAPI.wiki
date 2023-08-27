@@ -1,6 +1,6 @@
 ## This Documentation only applies to DisplayShops v2.0
 
- To implement your own Economy into DisplayShops, simply create a new instance of the `EcoHook` class and feed it your currency's **case-sensitive** name (For this example, Vault is used to show what logic is required):
+ To implement your own Economy into DisplayShops, simply create a new instance of the `EcoHook` class and feed it your currency's **_case-sensitive_** name (For this example, Vault is used to show what logic is required):
 ```java
 new EcoHook("Vault") {
     @Override
