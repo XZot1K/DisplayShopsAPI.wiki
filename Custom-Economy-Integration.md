@@ -48,6 +48,19 @@ ecoHandler.getEconomyRegistry().put("vault", new EcoHook() {
     }
 }
 ```
+## Optional
+If you would like to configure the Appearance of the currency, such as the symbol or display name, from the code, then override the following methods:
+```java
+public String getAltName();
+public void setAltName(String altName);
+public String getSymbol();
+public void setSymbol(String symbol);
+public int getDecimalPlacement();
+public void setDecimalPlacement(int decimalPlacement);
+public boolean isRawPlaceholderValue();
+public void setRawPlaceholderValue(boolean rawPlaceholderValue);
+```
+## Configuring Currency Appearance 
 In addition, make sure to add your custom currency to the `currency-settings` section within the `config.yml`:
 ```yaml
 currency-settings:
@@ -60,6 +73,8 @@ currency-settings:
 Ensure the name, in this case `Vault`, is set to the name of your custom currency (case-sensitive).
 
 If you would like the currency to be used by default simply set the `default-currency-type` option to the name of your custom currency in the same `config.yml`.
+
+***
 
 That's it! Once this is done, your economy has its own `EcoHook` injected into the DisplayShops EconomyHandler registry. From this point on, DisplayShops will allow the player to select the economy within their Shop's edit menu as the accepted currency.
 
