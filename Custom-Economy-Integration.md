@@ -48,7 +48,7 @@ ecoHandler.getEconomyRegistry().put("vault", new EcoHook() {
     }
 }
 ```
-## Optional
+## Configuring Currency Appearance (Optional)
 If you would like to configure the Appearance of the currency, such as the symbol or display name, from the code, then override the following methods:
 ```java
 public String getAltName();
@@ -60,8 +60,8 @@ public void setDecimalPlacement(int decimalPlacement);
 public boolean isRawPlaceholderValue();
 public void setRawPlaceholderValue(boolean rawPlaceholderValue);
 ```
-## Configuring Currency Appearance 
-In addition, make sure to add your custom currency to the `currency-settings` section within the `config.yml`:
+## Alternative
+If not done through code, then add your custom currency to the `currency-settings` section within the `config.yml`:
 ```yaml
 currency-settings:
   Vault:
