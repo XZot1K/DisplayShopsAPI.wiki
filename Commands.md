@@ -38,8 +38,8 @@
 | /displayshops [marketregionlist/mrl] | Obtains a full list of all existing market region IDs. The argument 'marketregionlist' or 'mrl' can be used here. |
 | /displayshops cost [region] [cost] | Sets the initial rent cost of the defined region (if no region is specified, then the current location is used). |
 | /displayshops [renewcost/rcost] [region] [cost] | Sets the rent renewal cost of the defined region (if no region is specified, then the current location is used). |
-| /displayshops unlock [player] | Unlocks all base-block materials for the provided player. |
-| /displayshops lock [player] | Locks all base-block materials for the provided player. |
+| /displayshops unlock [player] [appearance] | Unlocks all appearances (or a specific appearance) for the provided player ([appearance] is Optional). |
+| /displayshops lock [player] [appearance] | Locks all appearances (or a specific appearance) for the provided player ([appearance] is Optional). |
 | /displayshops clear [world] | Clears (Deletes) all shops found in the defined world. |
 | /displayshops cleanup | Cleans all semi-broken to broken shops found throughout the virtual memory. |
 | /displayshops cdb | Cleans all the entire database of invalid data that is no longer needed. |
