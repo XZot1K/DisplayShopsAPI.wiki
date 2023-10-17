@@ -82,6 +82,15 @@ if (ecoHook != null) return;
 
 double balance = ecoHook.getBalance(player.getUniqueId());
 ```
+## Currency Removal (Disabling a Currency)
+Within the `config.yml`, the currency's identifier must be added to the `currency-blacklist` list. Otherwise the currency will remain in rotation and will not function properly if other settings are not present.
+
+For example, if the `Vault` currency needs to be removed the following would be used within the `config.yml`:
+```yaml
+# Economy currencies within this list will be unavailable for player's to select in their shop's edit menu without permission.
+# Preset economy IDs: [ "Vault", "item-for-item", "PlayerPoints" ]
+currency-blacklist: [ "Vault" ]
+``` 
 ***
 ## Example Project Code
 A [Simple Economy Plugin](https://github.com/XZot1K/SimpleEconomy) was made showing specifically how to tackle this task.
