@@ -46,3 +46,4 @@
 | /displayshops reset | Resets the market region at the player's current location (Clears shops, rent, etc.). |
 | /displayshops reset [id] | Resets the market region entered (Clears shops, rent, etc.). |
 | /displayshops [block/unblock] | Blocks and un-blocks the held item from being sold in shops. |
+| /displayshops kill [stand/drop] [radius] | Kills all ArmorStands or Drops in a defined radius (not specifying a radius defaults to 8). |
