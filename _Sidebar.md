@@ -1,6 +1,6 @@
 **Wiki**
 * [Home](https://github.com/XZot1K/DisplayShopsAPI/wiki)
-
+* [Resource Page](https://github.com/XZot1K/DisplayShopsAPI/wiki/Resource-Page)
 **General Help**
 * [Commands](https://github.com/XZot1K/DisplayShopsAPI/wiki/commands)
 * [Permissions](https://github.com/XZot1K/DisplayShopsAPI/wiki/permissions)
