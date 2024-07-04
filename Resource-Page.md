@@ -92,8 +92,6 @@ To access the plugin from another plugin, add DisplayShops as a dependency and t
 * **ChatInteractionType** - this contains all chat interaction types alongside their interaction IDs.
 * **ChatInteractionEvent** - this event is fired before a chat interaction is fully initiated.
 
-[![https://i.imgur.com/M9ev9sW.png](https://i.imgur.com/M9ev9sW.png)]('https://discord.gg/7TPTvgeCvU')
-
 ![https://i.imgur.com/jq2Nxqf.png](https://i.imgur.com/jq2Nxqf.png)
 Please follow the terms and conditions below:
 
@@ -103,4 +101,4 @@ Please follow the terms and conditions below:
 * Communicate, use the discussion, and/or contact the developer for anything related to the plugin. Don't bash the plugin, produce hate, or lash out because you're frustrated about something. Contact the developer for assistance to reach a resolution!
 
 ## **These terms and conditions are further extended by the TOS found on the ZotWare official website**
-([URL]https://www.zotware.dev/tos[/URL]).
+https://www.zotware.dev/tos
